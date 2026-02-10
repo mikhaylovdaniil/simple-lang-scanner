@@ -1,0 +1,8 @@
+void funcname() {
+  while(123) {
+      int[] = somenum;
+      break;
+      if(id >= 100);
+    }
+  return;
+}
